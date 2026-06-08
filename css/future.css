@@ -1,0 +1,280 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1024px;
+    position: relative;
+    margin: 0 auto;
+}
+.header{
+    width: 1024px;
+    height: 100px;
+    background: yellow;
+    display: inline-block;
+    vertical-align: top;
+    padding: 20px;
+}
+.menu{
+    display: inline-block;
+    width: 660px;
+    background: yellow;
+    vertical-align: top;
+    margin-left: 30px;
+}
+.header__logo{
+    width: 200px;
+    display: inline-block;
+ vertical-align: middle;
+}
+.menu__element{
+    text-decoration: none;
+    display: inline-block;
+    vertical-align: middle;
+    width: 150px;
+    padding: 20px;
+      margin: 10px
+}
+.hero{
+    width:1024px;
+    height: 400px;
+    background: pink;   
+    
+}
+.generation{
+    width: 1024px;
+    height: 300px;
+    background: wheat;
+}
+.main__element{
+    font-size: 50px;
+}
+.menu__element-active{
+    text-decoration: none;
+    display: inline-block;
+    vertical-align: middle;
+    width: 70px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background: white;
+    padding: 5px;
+    margin: 20px;
+}
+.menu__link{
+    text-decoration: none;
+}
+.hero__info{
+    width: 620px;
+    height: 400px;
+    display: inline-block;
+    vertical-align:top;
+    font-size: 50px;
+    padding: 40px; 
+    background: pink;
+}
+.hero__text{
+    font-size: 35px;
+    margin: 10px;
+    padding: 5px;
+    margin-top: 30px;
+}
+.hero__buttom{
+    font-size: 20px;
+    border: 2px solid black;
+    background: yellow;
+    border-radius: 100px;
+    width: 150px;
+    padding: 5px;   
+    margin-top: 50px;
+}
+.hero__image{
+width: 150px;
+}
+.grandma{
+    width: 64px;
+}
+.generation{
+    width: 1024px;
+    height: 550px;
+    background: lightyellow;
+    display: inline-block;
+
+}
+.generation__past{
+width: 270px;
+height: 300px;
+border: 3px solid black;
+border-radius: 50px 50px 50px 50px;
+background: yellow;
+display: inline-block;
+vertical-align: top;
+margin: 30px;
+padding: 20px;
+}
+.generation__present{
+width: 270px;
+height: 300px;
+border: 3px solid black;
+border-radius: 50px 50px 50px 50px;
+background: blue;
+display: inline-block;
+vertical-align: top;
+margin: 30px;
+padding: 20px;
+}
+.generation__future{
+width: 270px;
+height: 300px;
+border: 3px solid black;
+border-radius: 50px 50px 50px 50px;
+background: red;
+display: inline-block;
+vertical-align: top;
+margin: 30px;
+padding: 20px;
+}
+.generation__past-title , .generation__present-title , .generation__future-title{
+    margin-top: 35px;
+    vertical-align: top;
+    font-size: 20px;
+}
+.generation__past-text, .generation__present-text, .generation__future-text{
+    margin-top: 50px;
+    font-size: 20px;
+}
+.footer{
+    width: 1024px;
+    height: 100px;
+    background: black;
+    padding: 30px;
+    margin-top: 0px;
+    margin-left: -70px;
+}
+.footer__text{
+    font-size: 35px;
+    color: lightblue;
+}
+.hero__image{
+
+
+}
+.hero__picture{
+    width: 300px;
+    margin-left: 100px;
+    padding-top: 100px;
+     display: inline-block;
+    vertical-align: top;
+}
+.familly__generation-grandma{
+    width: 450px;
+    height: 300px;
+    margin-left: 50px;
+    background: lightblue;
+    margin-top: 0px;
+    border: 2px solid black;
+    display: inline-block;
+     vertical-align: top;
+     padding: 20px;
+     border-radius: 10px;
+     margin-top: 10px;
+}
+.familly__generation-granddad{
+    width: 450px;
+    height: 300px;
+    margin-left: 20px;
+    background: pink;
+    margin-top: 0px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: inline-block;
+     vertical-align: top;
+       padding: 20px;
+     border-radius: 10px;
+     margin-top: 10px;
+}
+.familly__generation-grandma1{
+    width: 450px;
+    height: 300px;
+    margin-left: 50px;
+    background: lightblue;
+    margin-top: 20px;
+    border: 2px solid black;
+    border-radius: 10px;    
+    display: inline-block;
+    padding: 20px;
+    vertical-align: top;
+}
+.familly__generation-granddad1{
+    width: 450px;
+    height: 300px;
+    margin-left: 20px;
+    background: pink;
+    margin-top: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: inline-block;
+      vertical-align: top;
+      padding: 20px;
+}
+.familly__generation-line, {
+    font-size: 35px;
+}
+.familly__generation-text{
+    font-size: 25px;
+}
+.amilly__generation-line2{
+    font-size: 35px;
+}
+.familly__generation-text2{
+    font-size: 30px;
+}
+.familly__generation-text2{
+ font-size: 25px;
+}
+.spilne{
+    border: 3px solid black;
+    width: 420px;
+    display: inline-block;
+    vertical-align:top;
+    height: 150px;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin-left: 70px;
+    padding: 20px;
+}
+.text{
+    margin: 30px;
+    font-size: 25px;
+}
+.rizne{
+    border: 3px solid black;
+    width: 420px;
+    display: inline-block;
+    vertical-align:top;
+    height: 150px;
+    border-radius: 20px;
+    margin-top: -125px;
+    margin-left: 450px;
+    padding: 20px;
+}
+.text{
+    margin: 30px;
+    font-size: 25px;
+    margin-left: 60px;
+    margin-top: -50px;
+}
+.text1{
+    margin: 20px;
+    font-size: 20px;
+}
+.photo3{
+    width: 50px;
+}
+
+.photo2{
+    width: 50px;
+    margin-top: 20px;
+    font-size: 20px;
+}
